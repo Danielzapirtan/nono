@@ -16,3 +16,21 @@
   margin-top: 10mm;
 }
 
+.controls {
+  width: 64mm;
+  height: 76mm;
+  background-color: #cc8;
+  border: 3px solid #222;
+  margin-top: 2mm;
+  margin-left: 2mm;
+}
+
+.note {
+  width: 64mm;
+  height: 76mm;
+  background-color: #cc8;
+  border: 3px solid #222;
+  margin-top: 2mm;
+  margin-left: 2mm;
+}
+
