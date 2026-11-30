@@ -34,7 +34,7 @@ function renderResults() {
 	const myCountNote = parseInt(countNote.value);
 	const sol = sols(myNota, myDorinta, myCountNote);
 	const maxNota = 10;
-	if (false && (sol[3] > maxNota || ((sol[3] === maxNota) && (sol[4] !== 0))))
+	if (sol[3] > maxNota || ((sol[3] === maxNota) && (sol[4] !== 0)))
 		renderNoSolutions();
 	else
 		renderSolutions(sol);
